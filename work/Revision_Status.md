@@ -1,6 +1,10 @@
 # Research revision status
 
-Current revision, 6 November 2026: June recovery and artifact verification are complete. The capstone notebook, report and local paper page now use the corrected February–June results. The report notebook completed all four aggregate-verification cells without querying the warehouse or refitting models. June remains retrospective: prior exposure was uncertain, source defects were inspected, and its first VM's private predictions were lost before the disclosed rerun. No new GitHub push or portal submission has been made.
+The [revised public capstone report](https://ridoy1211.github.io/Flyrank-Internship-ML/) and its [repository copy](Capstone_Report.md) present the February–June evaluation. The revised report supersedes the exploratory capstone dated 31 August 2026. [PR #1](https://github.com/ridoy1211/Flyrank-Internship-ML/pull/1) records the publication of the corrected analysis.
+
+The revision compares equal 28-day windows, uses earlier training periods, adds simple comparison rules and accounts for missing outcomes in the 50-page lists. These changes affect the comparison, so the original and revised scores answer different versions of the question. June is a disclosed retrospective rerun after earlier source inspection and the loss of private checkpoints in an expired Colab runtime.
+
+The [public capstone notebook](notebooks/capstone.ipynb) has five executable cells that verify archived aggregates and regenerate the reported tables. The [computation instructions](research/README.md) describe the separate warehouse reproduction with approved access.
 
 The repair log below records earlier states and is retained for provenance; its “next” or “pending” statements are historical. Current results are in `work/research/results/verified_development_v1/` and `work/research/results/june_recovery/20261105T181747Z/`.
 

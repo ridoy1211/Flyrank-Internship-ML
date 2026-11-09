@@ -2,7 +2,7 @@
 
 **Author:** Ridoy Hasan · FlyRank ML Internship
 
-[Read the paper](https://ridoy1211.github.io/Flyrank-Internship-ML/) · [Capstone notebook](work/notebooks/capstone.ipynb)
+[Read the revised capstone report](https://ridoy1211.github.io/Flyrank-Internship-ML/) · [Capstone notebook](work/notebooks/capstone.ipynb) · [Revision history](work/Revision_Status.md)
 
 This project asks whether fixed learned scores improve a 50-page review queue over simple historical ranking rules for a later click-decline pattern. The corrected analysis uses equal 28-day windows, past-only training and explicit unknown-outcome accounting.
 
